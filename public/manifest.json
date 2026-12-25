@@ -1,0 +1,18 @@
+{
+  "name": "IronLock — AI Workout & Screen-Time Vault",
+  "short_name": "IronLock",
+  "description": "Earn screen time with AI-verified reps, real-time form correction, RPG gamification, and custom curated workouts.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090b10",
+  "theme_color": "#10b981",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
